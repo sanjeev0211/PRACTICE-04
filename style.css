@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(217, 234, 228);
+
+}
+.container{
+    width: 220px;
+    height: 220px;
+    display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.stack{
+    position: relative;
+    width: 180px;
+    height: 180px;
+    background-color: rgb(19, 198, 105);
+}
+
+
+.stack span{
+    position: absolute;
+    height:  180px;
+    width: 180px;
+    background-color: rgb(78, 59, 162);
+    box-shadow: 0px 15px 30px #57555557;
+    transform-origin: center;
+    animation: rotate 6s linear  infinite;
+}
+.stack span:nth-child(1){
+    transform:rotate(0deg);
+    background-color: rgb(102, 39, 220);
+    animation-delay: 0s;
+}
+.stack span:nth-child(2){
+    transform:rotate(0deg);
+animation-delay: 1s;
+}
+.stack span:nth-child(3){
+    transform:rotate(10deg);
+animation-delay: 1.5s;
+}.stack span:nth-child(4){
+    transform:rotate(20deg);
+animation-delay: 2s;
+}.stack span:nth-child(5){
+    transform:rotate(30deg);
+
+}.stack span:nth-child(6){
+    transform:rotate(40deg);
+animation-delay: 2.5s ;
+}.stack span:nth-child(7){
+    transform:rotate(50deg);
+animation-delay: 3s;
+}
+.stack span:nth-child(8){
+    transform:rotate(60deg);
+background-color: rgb(94, 21, 196);
+animation-delay: 3.2s;
+}
+@keyframes rotate{
+    from{}
+    to{transform: rotate(360deg);
+    }
+}
